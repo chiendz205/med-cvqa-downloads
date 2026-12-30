@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "title": "Med-CVQA · Windows x64 · Bản thử nghiệm",
+  "version": "0.1.0-preview.1",
+  "publishedAt": "2026-12-30",
+  "installer": {
+    "url": "https://github.com/chiendz205/med-cvqa-downloads/releases/download/v0.1.0-windows-preview.1/Med-CVQA-Setup-0.1.0-x64.exe",
+    "fileName": "Med-CVQA-Setup-0.1.0-x64.exe",
+    "sizeBytes": 283927026,
+    "sha256": "adea588784a9d1829d246a64dcc9d5787bb5f75fa7a4a273ddaca69c973bb2e3"
+  }
+}
